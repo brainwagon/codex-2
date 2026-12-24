@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#081325">
+<title>A Star to Share</title>
+<link rel="stylesheet" href="src/screen.css">
+</head>
+<body>
+<main id="player" class="cover" aria-label="A Star to Share, a one-minute animated short">
+  <div id="screen">
+    <canvas width="1920" height="1080" role="img" aria-label="A little mouse carries a gingerbread star through the snow."></canvas>
+    <audio id="track" preload="auto" src="audio/film.mp3"></audio>
+    <button id="start" aria-label="Play">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M5 4Q5 1 8 3L21 10Q24 12 21 14L8 21Q5 23 5 20Z"/></svg>
+      <span>Play</span>
+    </button>
+    <div id="controls" role="group" aria-label="Playback">
+      <button id="toggle" aria-keyshortcuts="Space" aria-label="Play">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path class="off" fill="currentColor" stroke="none" d="M5 4Q5 1 8 3L21 10Q24 12 21 14L8 21Q5 23 5 20Z"/>
+          <path class="on" stroke-width="5" d="M7 5V19M17 5V19"/>
+        </svg>
+      </button>
+      <button id="replay" aria-keyshortcuts="R" title="Replay (R)" aria-label="Replay">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 3V9H9.4 M4 8.5A8.8 8.8 0 1 1 3.5 15"/></svg>
+        <span>Replay</span>
+      </button>
+      <output id="counter" aria-live="off">0:00</output>
+      <input type="range" min="0" max="64" step="0.01" value="0" aria-label="Time" id="seek">
+      <span id="duration">1:04</span>
+      <button id="sound" aria-keyshortcuts="M" aria-label="Mute">
+        <svg viewBox="0 0 26 24" aria-hidden="true">
+          <path fill="currentColor" stroke="none" d="M2 9Q2 8 3 8H7L12 3Q14 2 14 4V20Q14 22 12 21L7 16H3Q2 16 2 15Z"/>
+          <path class="off" d="M17.3 8Q20 12 17.3 16M21 4.8Q26.6 12 21 19.2"/>
+          <path class="on" d="M18 9L24 15M24 9L18 15"/>
+        </svg>
+      </button>
+      <button id="fullscreen" aria-keyshortcuts="F" aria-label="Full screen">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path class="off" d="M3 9V4H9 M15 4H21V9 M3 15V20H9 M15 20H21V15"/>
+          <path class="on" d="M9 4V9H3 M21 9H15V4 M9 20V15H3 M21 15H15V20"/>
+        </svg>
+      </button>
+    </div>
+    <p id="notice" role="alert" hidden></p>
+  </div>
+</main>
+<script src="src/draw.js"></script>
+<script src="src/blocking.js"></script>
+<script src="src/village.js"></script>
+<script src="src/biscuit.js"></script>
+<script src="src/nib.js"></script>
+<script src="src/finch.js"></script>
+<script src="src/cast.js"></script>
+<script src="src/light.js"></script>
+<script src="src/lettering.js"></script>
+<script src="src/film.js"></script>
+<script src="src/player.js"></script>
+</body>
+</html>
